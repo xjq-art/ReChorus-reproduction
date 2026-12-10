@@ -1,0 +1,126 @@
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 16:11:04 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ cl_rate            | 0.2     
+ data_appendix      |         
+ dataset            | Yelp2018
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eps                | 0.1     
+ eval_batch_size    | 256     
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ temperature        | 0.2     
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/Yelp2018\BaseReader.pkl
+INFO:root:#params: 4461952
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 38049x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 31669x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 16:20:11 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ cl_rate            | 0.2     
+ data_appendix      |         
+ dataset            | Yelp2018
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eps                | 0.1     
+ eval_batch_size    | 256     
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ temperature        | 0.2     
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/Yelp2018\BaseReader.pkl
+INFO:root:#params: 4461952
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 38049x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 31669x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@20:0.0005,NDCG@20:0.0002)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.9400 [104.7 s]    dev=(HR@20:0.0489,NDCG@20:0.0200) * [2.4 s]
+INFO:root:Epoch 2     loss=1.9084 [101.1 s]    (dev skipped)
+INFO:root:Epoch 3     loss=1.9071 [101.9 s]    (dev skipped)
+INFO:root:Epoch 4     loss=1.9066 [104.2 s]    (dev skipped)
+INFO:root:Epoch 5     loss=1.9064 [105.4 s]    dev=(HR@20:0.0553,NDCG@20:0.0230) * [2.5 s]
+INFO:root:Epoch 6     loss=1.9061 [104.8 s]    (dev skipped)
+INFO:root:Epoch 7     loss=1.9060 [103.5 s]    (dev skipped)
+INFO:root:Epoch 8     loss=1.9058 [105.0 s]    (dev skipped)
+INFO:root:Epoch 9     loss=1.9059 [105.5 s]    (dev skipped)
+INFO:root:Epoch 10    loss=1.9056 [105.2 s]    dev=(HR@20:0.0575,NDCG@20:0.0237) * [2.4 s]
+INFO:root:Epoch 11    loss=1.9056 [103.6 s]    (dev skipped)
+INFO:root:Epoch 12    loss=1.9053 [104.7 s]    (dev skipped)
+INFO:root:Epoch 13    loss=1.9053 [105.2 s]    (dev skipped)
+INFO:root:Epoch 14    loss=1.9054 [106.0 s]    (dev skipped)
+INFO:root:Epoch 15    loss=1.9053 [104.7 s]    dev=(HR@20:0.0573,NDCG@20:0.0236) [2.2 s]
+INFO:root:Epoch 16    loss=1.9052 [105.1 s]    (dev skipped)
+INFO:root:Epoch 17    loss=1.9052 [104.1 s]    (dev skipped)
+INFO:root:Epoch 18    loss=1.9053 [104.5 s]    (dev skipped)
+INFO:root:Epoch 19    loss=1.9052 [105.4 s]    (dev skipped)
+INFO:root:Epoch 20    loss=1.9053 [105.3 s]    dev=(HR@20:0.0564,NDCG@20:0.0234) [2.3 s]
+INFO:root:Epoch 21    loss=1.9052 [105.8 s]    (dev skipped)
+INFO:root:Epoch 22    loss=1.9052 [103.6 s]    (dev skipped)
+INFO:root:Epoch 23    loss=1.9050 [105.2 s]    (dev skipped)
+INFO:root:Epoch 24    loss=1.9051 [105.4 s]    (dev skipped)
+INFO:root:Epoch 25    loss=1.9051 [105.7 s]    dev=(HR@20:0.0567,NDCG@20:0.0232) [2.5 s]
+INFO:root:Epoch 26    loss=1.9051 [105.7 s]    (dev skipped)
+INFO:root:Epoch 27    loss=1.9050 [105.7 s]    (dev skipped)
+INFO:root:Epoch 28    loss=1.9050 [102.4 s]    (dev skipped)
+INFO:root:Epoch 29    loss=1.9049 [88.6 s]    (dev skipped)
+INFO:root:Epoch 30    loss=1.9050 [88.8 s]    dev=(HR@20:0.0567,NDCG@20:0.0233) [1.1 s]
+INFO:root:Early stop at 30 based on dev result.
+INFO:root:
+Best Iter(dev)=   10	 dev=(HR@20:0.0575,NDCG@20:0.0237) [3122.4 s]
+INFO:root:Load model from ../model/SimGCL/SimGCL__Yelp2018__0__lr=0.001__l2=0.0001__emb_size=64__n_layers=3__eps=0.1__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@20:0.0575,NDCG@20:0.0237)
+INFO:root:
+Test After Training: (HR@20:0.0316,NDCG@20:0.0125)
+INFO:root:
+--------------------------------------------- END: 2026-12-06 17:14:02 ---------------------------------------------

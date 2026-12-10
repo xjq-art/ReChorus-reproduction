@@ -1,0 +1,33 @@
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 23:12:39 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ cl_rate            | 0.5     
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eps                | 0.1     
+ eval_batch_size    | 64      
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ temperature        | 0.2     
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/iFashion\BaseReader.pkl

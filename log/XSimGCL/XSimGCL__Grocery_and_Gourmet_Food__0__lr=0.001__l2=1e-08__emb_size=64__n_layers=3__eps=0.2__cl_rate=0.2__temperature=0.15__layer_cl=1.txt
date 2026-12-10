@@ -1,0 +1,267 @@
+INFO:root:Namespace(model_name='XSimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-01 20:17:04 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 1024                
+ cl_rate            | 0.2                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 0                   
+ emb_size           | 64                  
+ epoch              | 1                   
+ eps                | 0.2                 
+ eval_batch_size    | 256                 
+ gpu                | 0                   
+ l2                 | 1e-08               
+ layer_cl           | 1                   
+ lr                 | 0.001               
+ main_metric        |                     
+ n_layers           | 3                   
+ num_neg            | 1                   
+ num_workers        | 5                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 0                   
+ temperature        | 0.15                
+ test_all           | 0                   
+ topk               | 5,10,20,50          
+===========================================
+INFO:root:Device: cuda
+INFO:root:Reading data from "data/", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Save corpus to data/Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:XSimGCL(
+  (encoder): XSimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 8714x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 14682x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Namespace(model_name='XSimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-01 20:19:35 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 1024                
+ cl_rate            | 0.2                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 0                   
+ emb_size           | 64                  
+ epoch              | 1                   
+ eps                | 0.2                 
+ eval_batch_size    | 256                 
+ gpu                | 0                   
+ l2                 | 1e-08               
+ layer_cl           | 1                   
+ lr                 | 0.001               
+ main_metric        |                     
+ n_layers           | 3                   
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 0                   
+ temperature        | 0.15                
+ test_all           | 0                   
+ topk               | 5,10,20,50          
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:XSimGCL(
+  (encoder): XSimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 8714x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 14682x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0542,NDCG@5:0.0328,HR@10:0.1063,NDCG@10:0.0494,HR@20:0.2091,NDCG@20:0.0751,HR@50:0.5316,NDCG@50:0.1380)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.2671 [2.5 s]	dev=(HR@5:0.2675,NDCG@5:0.2052) [0.1 s] *
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@5:0.2675,NDCG@5:0.2052) [2.7 s] 
+INFO:root:Load model from ../model/XSimGCL/XSimGCL__Grocery_and_Gourmet_Food__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.15__layer_cl=1.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2675,NDCG@5:0.2052,HR@10:0.3466,NDCG@10:0.2307,HR@20:0.4548,NDCG@20:0.2579,HR@50:0.6851,NDCG@50:0.3031)
+INFO:root:
+Test After Training: (HR@5:0.2110,NDCG@5:0.1559,HR@10:0.2846,NDCG@10:0.1795,HR@20:0.3951,NDCG@20:0.2072,HR@50:0.6536,NDCG@50:0.2579)
+INFO:root:
+--------------------------------------------- END: 2026-12-01 20:19:45 ---------------------------------------------
+INFO:root:Namespace(model_name='XSimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-01 20:29:46 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 1024                
+ cl_rate            | 0.2                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 200                 
+ eps                | 0.2                 
+ eval_batch_size    | 256                 
+ gpu                | 0                   
+ l2                 | 1e-08               
+ layer_cl           | 1                   
+ lr                 | 0.001               
+ main_metric        | NDCG@20             
+ n_layers           | 3                   
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 0                   
+ temperature        | 0.15                
+ test_all           | 0                   
+ topk               | 5,10,20,50          
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:XSimGCL(
+  (encoder): XSimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 8714x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 14682x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0542,NDCG@5:0.0328,HR@10:0.1063,NDCG@10:0.0494,HR@20:0.2091,NDCG@20:0.0751,HR@50:0.5316,NDCG@50:0.1380)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.2671 [2.2 s]	dev=(HR@20:0.4539,NDCG@20:0.2575) [0.1 s] *
+INFO:root:Epoch 2     loss=1.1440 [1.7 s]	dev=(HR@20:0.4506,NDCG@20:0.2556) [0.1 s]
+INFO:root:Epoch 3     loss=1.1095 [1.7 s]	dev=(HR@20:0.4506,NDCG@20:0.2559) [0.1 s]
+INFO:root:Epoch 4     loss=1.0867 [1.7 s]	dev=(HR@20:0.4519,NDCG@20:0.2567) [0.1 s]
+INFO:root:Epoch 5     loss=1.0695 [1.7 s]	dev=(HR@20:0.4542,NDCG@20:0.2587) [0.1 s] *
+INFO:root:Epoch 6     loss=1.0532 [1.7 s]	dev=(HR@20:0.4603,NDCG@20:0.2624) [0.1 s] *
+INFO:root:Epoch 7     loss=1.0374 [1.7 s]	dev=(HR@20:0.4645,NDCG@20:0.2655) [0.1 s] *
+INFO:root:Epoch 8     loss=1.0203 [1.7 s]	dev=(HR@20:0.4714,NDCG@20:0.2699) [0.1 s] *
+INFO:root:Epoch 9     loss=1.0030 [1.6 s]	dev=(HR@20:0.4783,NDCG@20:0.2750) [0.1 s] *
+INFO:root:Epoch 10    loss=0.9835 [1.7 s]	dev=(HR@20:0.4869,NDCG@20:0.2800) [0.1 s] *
+INFO:root:Epoch 11    loss=0.9623 [1.7 s]	dev=(HR@20:0.4969,NDCG@20:0.2862) [0.1 s] *
+INFO:root:Epoch 12    loss=0.9397 [1.7 s]	dev=(HR@20:0.5062,NDCG@20:0.2926) [0.1 s] *
+INFO:root:Epoch 13    loss=0.9141 [1.7 s]	dev=(HR@20:0.5179,NDCG@20:0.2998) [0.1 s] *
+INFO:root:Epoch 14    loss=0.8879 [1.7 s]	dev=(HR@20:0.5312,NDCG@20:0.3078) [0.1 s] *
+INFO:root:Epoch 15    loss=0.8585 [1.7 s]	dev=(HR@20:0.5488,NDCG@20:0.3186) [0.1 s] *
+INFO:root:Epoch 16    loss=0.8288 [1.7 s]	dev=(HR@20:0.5620,NDCG@20:0.3285) [0.1 s] *
+INFO:root:Epoch 17    loss=0.7972 [1.7 s]	dev=(HR@20:0.5713,NDCG@20:0.3359) [0.1 s] *
+INFO:root:Epoch 18    loss=0.7653 [1.7 s]	dev=(HR@20:0.5795,NDCG@20:0.3417) [0.1 s] *
+INFO:root:Epoch 19    loss=0.7333 [1.7 s]	dev=(HR@20:0.5845,NDCG@20:0.3455) [0.1 s] *
+INFO:root:Epoch 20    loss=0.7044 [1.7 s]	dev=(HR@20:0.5874,NDCG@20:0.3479) [0.1 s] *
+INFO:root:Epoch 21    loss=0.6774 [1.7 s]	dev=(HR@20:0.5880,NDCG@20:0.3487) [0.1 s] *
+INFO:root:Epoch 22    loss=0.6530 [1.7 s]	dev=(HR@20:0.5867,NDCG@20:0.3486) [0.1 s]
+INFO:root:Epoch 23    loss=0.6310 [1.7 s]	dev=(HR@20:0.5861,NDCG@20:0.3481) [0.1 s]
+INFO:root:Epoch 24    loss=0.6120 [1.7 s]	dev=(HR@20:0.5846,NDCG@20:0.3476) [0.1 s]
+INFO:root:Epoch 25    loss=0.5950 [1.7 s]	dev=(HR@20:0.5829,NDCG@20:0.3465) [0.1 s]
+INFO:root:Epoch 26    loss=0.5792 [1.7 s]	dev=(HR@20:0.5808,NDCG@20:0.3456) [0.1 s]
+INFO:root:Epoch 27    loss=0.5662 [1.7 s]	dev=(HR@20:0.5797,NDCG@20:0.3446) [0.1 s]
+INFO:root:Epoch 28    loss=0.5531 [1.7 s]	dev=(HR@20:0.5770,NDCG@20:0.3431) [0.1 s]
+INFO:root:Epoch 29    loss=0.5426 [1.7 s]	dev=(HR@20:0.5744,NDCG@20:0.3414) [0.1 s]
+INFO:root:Epoch 30    loss=0.5321 [1.7 s]	dev=(HR@20:0.5726,NDCG@20:0.3403) [0.1 s]
+INFO:root:Early stop at 30 based on dev result.
+INFO:root:
+Best Iter(dev)=   21	 dev=(HR@20:0.5880,NDCG@20:0.3487) [55.4 s] 
+INFO:root:Load model from ../model/XSimGCL/XSimGCL__Grocery_and_Gourmet_Food__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.15__layer_cl=1.pt
+INFO:root:
+Dev  After Training: (HR@5:0.3863,NDCG@5:0.2912,HR@10:0.4789,NDCG@10:0.3212,HR@20:0.5880,NDCG@20:0.3487,HR@50:0.7760,NDCG@50:0.3858)
+INFO:root:
+Test After Training: (HR@5:0.3106,NDCG@5:0.2253,HR@10:0.4063,NDCG@10:0.2561,HR@20:0.5256,NDCG@20:0.2861,HR@50:0.7538,NDCG@50:0.3310)
+INFO:root:
+--------------------------------------------- END: 2026-12-01 20:30:47 ---------------------------------------------
+INFO:root:Namespace(model_name='XSimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-02 13:52:24 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 1024                
+ cl_rate            | 0.2                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 200                 
+ eps                | 0.2                 
+ eval_batch_size    | 256                 
+ gpu                | 0                   
+ l2                 | 1e-08               
+ layer_cl           | 1                   
+ lr                 | 0.001               
+ main_metric        | NDCG@20             
+ n_layers           | 3                   
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 0                   
+ temperature        | 0.15                
+ test_all           | 0                   
+ topk               | 5,10,20,50          
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:XSimGCL(
+  (encoder): XSimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 8714x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 14682x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0542,NDCG@5:0.0328,HR@10:0.1063,NDCG@10:0.0494,HR@20:0.2091,NDCG@20:0.0751,HR@50:0.5316,NDCG@50:0.1380)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.2671 [2.2 s]	dev=(HR@20:0.4549,NDCG@20:0.2580) [0.1 s] *
+INFO:root:Epoch 2     loss=1.1439 [1.7 s]	dev=(HR@20:0.4502,NDCG@20:0.2559) [0.1 s]
+INFO:root:Epoch 3     loss=1.1095 [1.7 s]	dev=(HR@20:0.4493,NDCG@20:0.2555) [0.1 s]
+INFO:root:Epoch 4     loss=1.0868 [1.7 s]	dev=(HR@20:0.4526,NDCG@20:0.2571) [0.1 s]
+INFO:root:Epoch 5     loss=1.0695 [1.7 s]	dev=(HR@20:0.4556,NDCG@20:0.2591) [0.1 s] *
+INFO:root:Epoch 6     loss=1.0532 [1.7 s]	dev=(HR@20:0.4596,NDCG@20:0.2616) [0.1 s] *
+INFO:root:Epoch 7     loss=1.0374 [1.7 s]	dev=(HR@20:0.4650,NDCG@20:0.2656) [0.1 s] *
+INFO:root:Epoch 8     loss=1.0203 [1.7 s]	dev=(HR@20:0.4712,NDCG@20:0.2700) [0.1 s] *
+INFO:root:Epoch 9     loss=1.0030 [1.7 s]	dev=(HR@20:0.4792,NDCG@20:0.2752) [0.1 s] *
+INFO:root:Epoch 10    loss=0.9835 [1.7 s]	dev=(HR@20:0.4865,NDCG@20:0.2801) [0.1 s] *
+INFO:root:Epoch 11    loss=0.9624 [1.7 s]	dev=(HR@20:0.4959,NDCG@20:0.2861) [0.1 s] *
+INFO:root:Epoch 12    loss=0.9397 [1.7 s]	dev=(HR@20:0.5078,NDCG@20:0.2927) [0.1 s] *
+INFO:root:Epoch 13    loss=0.9141 [1.7 s]	dev=(HR@20:0.5195,NDCG@20:0.2998) [0.1 s] *
+INFO:root:Epoch 14    loss=0.8879 [1.7 s]	dev=(HR@20:0.5327,NDCG@20:0.3079) [0.1 s] *
+INFO:root:Epoch 15    loss=0.8586 [1.7 s]	dev=(HR@20:0.5485,NDCG@20:0.3184) [0.1 s] *
+INFO:root:Epoch 16    loss=0.8288 [1.7 s]	dev=(HR@20:0.5613,NDCG@20:0.3279) [0.1 s] *
+INFO:root:Epoch 17    loss=0.7972 [1.7 s]	dev=(HR@20:0.5716,NDCG@20:0.3358) [0.1 s] *
+INFO:root:Epoch 18    loss=0.7653 [1.7 s]	dev=(HR@20:0.5787,NDCG@20:0.3416) [0.1 s] *
+INFO:root:Epoch 19    loss=0.7333 [1.7 s]	dev=(HR@20:0.5842,NDCG@20:0.3454) [0.1 s] *
+INFO:root:Epoch 20    loss=0.7044 [1.7 s]	dev=(HR@20:0.5864,NDCG@20:0.3478) [0.1 s] *
+INFO:root:Epoch 21    loss=0.6774 [1.7 s]	dev=(HR@20:0.5876,NDCG@20:0.3487) [0.1 s] *
+INFO:root:Epoch 22    loss=0.6530 [1.7 s]	dev=(HR@20:0.5858,NDCG@20:0.3480) [0.1 s]
+INFO:root:Epoch 23    loss=0.6311 [1.7 s]	dev=(HR@20:0.5850,NDCG@20:0.3476) [0.1 s]
+INFO:root:Epoch 24    loss=0.6120 [1.7 s]	dev=(HR@20:0.5842,NDCG@20:0.3471) [0.1 s]
+INFO:root:Epoch 25    loss=0.5950 [1.7 s]	dev=(HR@20:0.5838,NDCG@20:0.3467) [0.1 s]
+INFO:root:Epoch 26    loss=0.5792 [1.7 s]	dev=(HR@20:0.5806,NDCG@20:0.3455) [0.1 s]
+INFO:root:Epoch 27    loss=0.5662 [1.7 s]	dev=(HR@20:0.5788,NDCG@20:0.3442) [0.1 s]
+INFO:root:Epoch 28    loss=0.5531 [1.7 s]	dev=(HR@20:0.5767,NDCG@20:0.3427) [0.1 s]
+INFO:root:Epoch 29    loss=0.5426 [1.7 s]	dev=(HR@20:0.5746,NDCG@20:0.3415) [0.1 s]
+INFO:root:Epoch 30    loss=0.5321 [1.7 s]	dev=(HR@20:0.5724,NDCG@20:0.3401) [0.1 s]
+INFO:root:Early stop at 30 based on dev result.
+INFO:root:
+Best Iter(dev)=   21	 dev=(HR@20:0.5876,NDCG@20:0.3487) [55.7 s] 
+INFO:root:Load model from ../model/XSimGCL/XSimGCL__Grocery_and_Gourmet_Food__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.15__layer_cl=1.pt
+INFO:root:
+Dev  After Training: (HR@5:0.3856,NDCG@5:0.2910,HR@10:0.4808,NDCG@10:0.3217,HR@20:0.5876,NDCG@20:0.3487,HR@50:0.7754,NDCG@50:0.3857)
+INFO:root:
+Test After Training: (HR@5:0.3100,NDCG@5:0.2248,HR@10:0.4060,NDCG@10:0.2557,HR@20:0.5253,NDCG@20:0.2858,HR@50:0.7540,NDCG@50:0.3308)
+INFO:root:
+--------------------------------------------- END: 2026-12-02 13:53:26 ---------------------------------------------

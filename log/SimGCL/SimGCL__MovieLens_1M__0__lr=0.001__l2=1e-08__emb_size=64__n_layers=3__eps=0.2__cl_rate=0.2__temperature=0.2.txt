@@ -1,0 +1,465 @@
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-02 13:19:50 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 0           
+ emb_size           | 64          
+ epoch              | 1           
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Reading data from "data/", dataset = "MovieLens_1M" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Save corpus to data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.1851,NDCG@5:0.1265,HR@10:0.2881,NDCG@10:0.1597,HR@20:0.4311,NDCG@20:0.1957,HR@50:0.7154,NDCG@50:0.2520)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.8022 [36.7 s]	dev=(HR@20:0.3958,NDCG@20:0.1907) [0.1 s] *
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@20:0.3958,NDCG@20:0.1907) [36.8 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2022,NDCG@5:0.1358,HR@10:0.2881,NDCG@10:0.1635,HR@20:0.3958,NDCG@20:0.1907,HR@50:0.5847,NDCG@50:0.2283)
+INFO:root:
+Test After Training: (HR@5:0.1761,NDCG@5:0.1184,HR@10:0.2644,NDCG@10:0.1469,HR@20:0.3852,NDCG@20:0.1774,HR@50:0.5960,NDCG@50:0.2192)
+INFO:root:
+--------------------------------------------- END: 2026-12-02 13:20:34 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-02 13:22:54 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.1851,NDCG@5:0.1265,HR@10:0.2881,NDCG@10:0.1597,HR@20:0.4311,NDCG@20:0.1957,HR@50:0.7154,NDCG@50:0.2520)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.8023 [36.8 s]	dev=(HR@20:0.3977,NDCG@20:0.1907) [0.1 s] *
+INFO:root:Epoch 2     loss=1.6614 [36.4 s]	dev=(HR@20:0.3767,NDCG@20:0.1808) [0.1 s]
+INFO:root:Epoch 3     loss=1.6177 [36.1 s]	dev=(HR@20:0.3618,NDCG@20:0.1705) [0.1 s]
+INFO:root:Epoch 4     loss=1.5912 [35.8 s]	dev=(HR@20:0.3513,NDCG@20:0.1657) [0.1 s]
+INFO:root:Epoch 5     loss=1.5726 [35.7 s]	dev=(HR@20:0.3474,NDCG@20:0.1612) [0.1 s]
+INFO:root:Epoch 6     loss=1.5592 [35.8 s]	dev=(HR@20:0.3435,NDCG@20:0.1585) [0.1 s]
+INFO:root:Epoch 7     loss=1.5483 [36.4 s]	dev=(HR@20:0.3482,NDCG@20:0.1573) [0.1 s]
+INFO:root:Epoch 8     loss=1.5396 [36.2 s]	dev=(HR@20:0.3431,NDCG@20:0.1545) [0.1 s]
+INFO:root:Epoch 9     loss=1.5324 [36.4 s]	dev=(HR@20:0.3376,NDCG@20:0.1518) [0.1 s]
+INFO:root:Epoch 10    loss=1.5260 [35.9 s]	dev=(HR@20:0.3404,NDCG@20:0.1526) [0.1 s]
+INFO:root:Epoch 11    loss=1.5205 [35.9 s]	dev=(HR@20:0.3400,NDCG@20:0.1521) [0.1 s]
+INFO:root:Early stop at 11 based on dev result.
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@20:0.3977,NDCG@20:0.1907) [398.0 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2010,NDCG@5:0.1350,HR@10:0.2881,NDCG@10:0.1631,HR@20:0.3977,NDCG@20:0.1907,HR@50:0.5847,NDCG@50:0.2279)
+INFO:root:
+Test After Training: (HR@5:0.1781,NDCG@5:0.1187,HR@10:0.2662,NDCG@10:0.1470,HR@20:0.3841,NDCG@20:0.1767,HR@50:0.5950,NDCG@50:0.2185)
+INFO:root:
+--------------------------------------------- END: 2026-12-02 13:29:37 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-02 14:00:17 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.1851,NDCG@5:0.1265,HR@10:0.2881,NDCG@10:0.1597,HR@20:0.4311,NDCG@20:0.1957,HR@50:0.7154,NDCG@50:0.2520)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.8023 [36.3 s]	dev=(HR@20:0.3985,NDCG@20:0.1907) [0.1 s] *
+INFO:root:Epoch 2     loss=1.6614 [35.8 s]	dev=(HR@20:0.3774,NDCG@20:0.1807) [0.1 s]
+INFO:root:Epoch 3     loss=1.6176 [35.5 s]	dev=(HR@20:0.3626,NDCG@20:0.1706) [0.1 s]
+INFO:root:Epoch 4     loss=1.5911 [35.8 s]	dev=(HR@20:0.3505,NDCG@20:0.1653) [0.1 s]
+INFO:root:Epoch 5     loss=1.5726 [36.3 s]	dev=(HR@20:0.3489,NDCG@20:0.1619) [0.1 s]
+INFO:root:Epoch 6     loss=1.5592 [36.2 s]	dev=(HR@20:0.3458,NDCG@20:0.1587) [0.1 s]
+INFO:root:Epoch 7     loss=1.5482 [36.2 s]	dev=(HR@20:0.3486,NDCG@20:0.1577) [0.1 s]
+INFO:root:Epoch 8     loss=1.5395 [36.0 s]	dev=(HR@20:0.3458,NDCG@20:0.1550) [0.1 s]
+INFO:root:Epoch 9     loss=1.5323 [35.8 s]	dev=(HR@20:0.3411,NDCG@20:0.1529) [0.1 s]
+INFO:root:Epoch 10    loss=1.5259 [35.7 s]	dev=(HR@20:0.3400,NDCG@20:0.1529) [0.1 s]
+INFO:root:Epoch 11    loss=1.5205 [36.2 s]	dev=(HR@20:0.3392,NDCG@20:0.1516) [0.1 s]
+INFO:root:Early stop at 11 based on dev result.
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@20:0.3985,NDCG@20:0.1907) [396.6 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2002,NDCG@5:0.1345,HR@10:0.2869,NDCG@10:0.1626,HR@20:0.3985,NDCG@20:0.1907,HR@50:0.5839,NDCG@50:0.2276)
+INFO:root:
+Test After Training: (HR@5:0.1764,NDCG@5:0.1183,HR@10:0.2648,NDCG@10:0.1468,HR@20:0.3838,NDCG@20:0.1768,HR@50:0.5946,NDCG@50:0.2186)
+INFO:root:
+--------------------------------------------- END: 2026-12-02 14:06:59 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-02 19:57:52 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0501,NDCG@5:0.0286,HR@10:0.0967,NDCG@10:0.0435,HR@20:0.2008,NDCG@20:0.0697,HR@50:0.4934,NDCG@50:0.1268)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.6258 [36.9 s]	dev=(HR@20:0.2498,NDCG@20:0.1014) [0.1 s] *
+INFO:root:Epoch 2     loss=1.5229 [36.0 s]	dev=(HR@20:0.2459,NDCG@20:0.1002) [0.1 s]
+INFO:root:Epoch 3     loss=1.5033 [35.8 s]	dev=(HR@20:0.2490,NDCG@20:0.1010) [0.1 s]
+INFO:root:Epoch 4     loss=1.4916 [35.8 s]	dev=(HR@20:0.2553,NDCG@20:0.1034) [0.1 s] *
+INFO:root:Epoch 5     loss=1.4821 [36.1 s]	dev=(HR@20:0.2639,NDCG@20:0.1079) [0.1 s] *
+INFO:root:Epoch 6     loss=1.4730 [36.4 s]	dev=(HR@20:0.2740,NDCG@20:0.1142) [0.1 s] *
+INFO:root:Epoch 7     loss=1.4619 [36.4 s]	dev=(HR@20:0.2955,NDCG@20:0.1268) [0.1 s] *
+INFO:root:Epoch 8     loss=1.4479 [36.0 s]	dev=(HR@20:0.3111,NDCG@20:0.1407) [0.1 s] *
+INFO:root:Epoch 9     loss=1.4292 [36.2 s]	dev=(HR@20:0.3419,NDCG@20:0.1596) [0.1 s] *
+INFO:root:Epoch 10    loss=1.4043 [35.5 s]	dev=(HR@20:0.3747,NDCG@20:0.1780) [0.1 s] *
+INFO:root:Epoch 11    loss=1.3737 [35.8 s]	dev=(HR@20:0.4122,NDCG@20:0.1996) [0.1 s] *
+INFO:root:Epoch 12    loss=1.3387 [36.2 s]	dev=(HR@20:0.4508,NDCG@20:0.2198) [0.1 s] *
+INFO:root:Epoch 13    loss=1.3016 [36.4 s]	dev=(HR@20:0.4840,NDCG@20:0.2382) [0.1 s] *
+INFO:root:Epoch 14    loss=1.2635 [36.1 s]	dev=(HR@20:0.5121,NDCG@20:0.2529) [0.1 s] *
+INFO:root:Epoch 15    loss=1.2288 [35.7 s]	dev=(HR@20:0.5355,NDCG@20:0.2639) [0.1 s] *
+INFO:root:Epoch 16    loss=1.1971 [35.9 s]	dev=(HR@20:0.5484,NDCG@20:0.2712) [0.1 s] *
+INFO:root:Epoch 17    loss=1.1695 [35.8 s]	dev=(HR@20:0.5546,NDCG@20:0.2746) [0.1 s] *
+INFO:root:Epoch 18    loss=1.1460 [36.0 s]	dev=(HR@20:0.5589,NDCG@20:0.2784) [0.1 s] *
+INFO:root:Epoch 19    loss=1.1250 [36.8 s]	dev=(HR@20:0.5644,NDCG@20:0.2797) [0.1 s] *
+INFO:root:Epoch 20    loss=1.1075 [36.5 s]	dev=(HR@20:0.5714,NDCG@20:0.2807) [0.1 s] *
+INFO:root:Epoch 21    loss=1.0925 [36.5 s]	dev=(HR@20:0.5718,NDCG@20:0.2813) [0.1 s] *
+INFO:root:Epoch 22    loss=1.0790 [36.3 s]	dev=(HR@20:0.5695,NDCG@20:0.2804) [0.1 s]
+INFO:root:Epoch 23    loss=1.0666 [35.9 s]	dev=(HR@20:0.5671,NDCG@20:0.2798) [0.1 s]
+INFO:root:Epoch 24    loss=1.0564 [35.8 s]	dev=(HR@20:0.5660,NDCG@20:0.2793) [0.1 s]
+INFO:root:Epoch 25    loss=1.0464 [36.4 s]	dev=(HR@20:0.5660,NDCG@20:0.2784) [0.1 s]
+INFO:root:Epoch 26    loss=1.0378 [36.7 s]	dev=(HR@20:0.5640,NDCG@20:0.2778) [0.1 s]
+INFO:root:Epoch 27    loss=1.0309 [36.5 s]	dev=(HR@20:0.5621,NDCG@20:0.2764) [0.1 s]
+INFO:root:Epoch 28    loss=1.0240 [36.1 s]	dev=(HR@20:0.5589,NDCG@20:0.2742) [0.1 s]
+INFO:root:Epoch 29    loss=1.0175 [36.4 s]	dev=(HR@20:0.5589,NDCG@20:0.2733) [0.1 s]
+INFO:root:Epoch 30    loss=1.0123 [35.7 s]	dev=(HR@20:0.5550,NDCG@20:0.2712) [0.1 s]
+INFO:root:Early stop at 30 based on dev result.
+INFO:root:
+Best Iter(dev)=   21	 dev=(HR@20:0.5718,NDCG@20:0.2813) [1087.3 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.3080,NDCG@5:0.2061,HR@10:0.4278,NDCG@10:0.2451,HR@20:0.5718,NDCG@20:0.2813,HR@50:0.7529,NDCG@50:0.3173)
+INFO:root:
+Test After Training: (HR@5:0.2554,NDCG@5:0.1709,HR@10:0.3793,NDCG@10:0.2108,HR@20:0.5077,NDCG@20:0.2434,HR@50:0.7063,NDCG@50:0.2830)
+INFO:root:
+--------------------------------------------- END: 2026-12-02 20:16:05 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-03 13:05:20 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.1851,NDCG@5:0.1265,HR@10:0.2881,NDCG@10:0.1597,HR@20:0.4311,NDCG@20:0.1957,HR@50:0.7154,NDCG@50:0.2520)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.8021 [49.2 s]	dev=(HR@20:0.3970,NDCG@20:0.1905) [0.1 s] *
+INFO:root:Epoch 2     loss=1.6613 [43.3 s]	dev=(HR@20:0.3763,NDCG@20:0.1800) [0.1 s]
+INFO:root:Epoch 3     loss=1.6175 [43.9 s]	dev=(HR@20:0.3630,NDCG@20:0.1706) [0.1 s]
+INFO:root:Epoch 4     loss=1.5911 [43.0 s]	dev=(HR@20:0.3505,NDCG@20:0.1654) [0.1 s]
+INFO:root:Epoch 5     loss=1.5725 [42.6 s]	dev=(HR@20:0.3489,NDCG@20:0.1617) [0.1 s]
+INFO:root:Epoch 6     loss=1.5591 [43.3 s]	dev=(HR@20:0.3419,NDCG@20:0.1575) [0.1 s]
+INFO:root:Epoch 7     loss=1.5482 [51.0 s]	dev=(HR@20:0.3454,NDCG@20:0.1566) [0.1 s]
+INFO:root:Epoch 8     loss=1.5395 [51.2 s]	dev=(HR@20:0.3462,NDCG@20:0.1544) [0.1 s]
+INFO:root:Epoch 9     loss=1.5323 [50.7 s]	dev=(HR@20:0.3400,NDCG@20:0.1525) [0.1 s]
+INFO:root:Epoch 10    loss=1.5259 [50.6 s]	dev=(HR@20:0.3380,NDCG@20:0.1519) [0.1 s]
+INFO:root:Epoch 11    loss=1.5204 [51.9 s]	dev=(HR@20:0.3400,NDCG@20:0.1513) [0.1 s]
+INFO:root:Early stop at 11 based on dev result.
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@20:0.3970,NDCG@20:0.1905) [521.7 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2014,NDCG@5:0.1352,HR@10:0.2877,NDCG@10:0.1630,HR@20:0.3970,NDCG@20:0.1905,HR@50:0.5839,NDCG@50:0.2278)
+INFO:root:
+Test After Training: (HR@5:0.1781,NDCG@5:0.1195,HR@10:0.2637,NDCG@10:0.1470,HR@20:0.3831,NDCG@20:0.1772,HR@50:0.5960,NDCG@50:0.2194)
+INFO:root:
+--------------------------------------------- END: 2026-12-03 13:14:20 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-03 13:40:58 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.1851,NDCG@5:0.1265,HR@10:0.2881,NDCG@10:0.1597,HR@20:0.4311,NDCG@20:0.1957,HR@50:0.7154,NDCG@50:0.2520)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.8022 [52.7 s]	dev=(HR@20:0.3970,NDCG@20:0.1907) [0.1 s] *
+INFO:root:Epoch 2     loss=1.6613 [46.4 s]	dev=(HR@20:0.3751,NDCG@20:0.1799) [0.1 s]
+INFO:root:Epoch 3     loss=1.6175 [36.5 s]	dev=(HR@20:0.3610,NDCG@20:0.1701) [0.1 s]
+INFO:root:Epoch 4     loss=1.5910 [36.3 s]	dev=(HR@20:0.3532,NDCG@20:0.1652) [0.1 s]
+INFO:root:Epoch 5     loss=1.5724 [36.2 s]	dev=(HR@20:0.3489,NDCG@20:0.1622) [0.1 s]
+INFO:root:Epoch 6     loss=1.5590 [35.8 s]	dev=(HR@20:0.3443,NDCG@20:0.1582) [0.1 s]
+INFO:root:Epoch 7     loss=1.5480 [36.2 s]	dev=(HR@20:0.3450,NDCG@20:0.1566) [0.1 s]
+INFO:root:Epoch 8     loss=1.5393 [36.5 s]	dev=(HR@20:0.3427,NDCG@20:0.1542) [0.1 s]
+INFO:root:Epoch 9     loss=1.5321 [36.5 s]	dev=(HR@20:0.3392,NDCG@20:0.1520) [0.1 s]
+INFO:root:Epoch 10    loss=1.5256 [36.6 s]	dev=(HR@20:0.3388,NDCG@20:0.1522) [0.1 s]
+INFO:root:Epoch 11    loss=1.5201 [36.6 s]	dev=(HR@20:0.3407,NDCG@20:0.1518) [0.1 s]
+INFO:root:Early stop at 11 based on dev result.
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@20:0.3970,NDCG@20:0.1907) [427.1 s] 
+INFO:root:Load model from ../model/SimGCL/SimGCL__MovieLens_1M__0__lr=0.001__l2=1e-08__emb_size=64__n_layers=3__eps=0.2__cl_rate=0.2__temperature=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.2006,NDCG@5:0.1350,HR@10:0.2884,NDCG@10:0.1632,HR@20:0.3970,NDCG@20:0.1907,HR@50:0.5851,NDCG@50:0.2281)
+INFO:root:
+Test After Training: (HR@5:0.1775,NDCG@5:0.1189,HR@10:0.2641,NDCG@10:0.1467,HR@20:0.3852,NDCG@20:0.1772,HR@50:0.5932,NDCG@50:0.2185)
+INFO:root:
+--------------------------------------------- END: 2026-12-03 13:48:12 ---------------------------------------------
+INFO:root:Namespace(model_name='SimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-03 14:22:57 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 1024        
+ cl_rate            | 0.2         
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 10          
+ emb_size           | 64          
+ epoch              | 200         
+ eps                | 0.2         
+ eval_batch_size    | 256         
+ gpu                | 0           
+ l2                 | 1e-08       
+ lr                 | 0.001       
+ main_metric        | NDCG@20     
+ n_layers           | 3           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 0           
+ save_final_results | 0           
+ temperature        | 0.2         
+ test_all           | 0           
+ topk               | 5,10,20,50  
+===================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 586176
+INFO:root:SimGCL(
+  (encoder): SimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 3126x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 6033x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0501,NDCG@5:0.0286,HR@10:0.0967,NDCG@10:0.0435,HR@20:0.2008,NDCG@20:0.0697,HR@50:0.4934,NDCG@50:0.1268)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.6258 [55.9 s]	dev=(HR@20:0.2490,NDCG@20:0.1013) [0.1 s] *
+INFO:root:Epoch 2     loss=1.5230 [46.7 s]	dev=(HR@20:0.2455,NDCG@20:0.0998) [0.1 s]
+INFO:root:Epoch 3     loss=1.5033 [42.8 s]	dev=(HR@20:0.2482,NDCG@20:0.1008) [0.1 s]
+INFO:root:Epoch 4     loss=1.4916 [43.2 s]	dev=(HR@20:0.2576,NDCG@20:0.1037) [0.1 s] *
+INFO:root:Epoch 5     loss=1.4821 [43.3 s]	dev=(HR@20:0.2631,NDCG@20:0.1074) [0.1 s] *
+INFO:root:Epoch 6     loss=1.4730 [43.7 s]	dev=(HR@20:0.2736,NDCG@20:0.1141) [0.1 s] *
+INFO:root:Epoch 7     loss=1.4619 [43.6 s]	dev=(HR@20:0.2943,NDCG@20:0.1263) [0.1 s] *
+INFO:root:Epoch 8     loss=1.4479 [43.0 s]	dev=(HR@20:0.3103,NDCG@20:0.1405) [0.1 s] *
+INFO:root:Epoch 9     loss=1.4292 [43.4 s]	dev=(HR@20:0.3411,NDCG@20:0.1594) [0.1 s] *
+INFO:root:Epoch 10    loss=1.4043 [43.9 s]	dev=(HR@20:0.3751,NDCG@20:0.1783) [0.1 s] *
+INFO:root:Epoch 11    loss=1.3737 [45.2 s]	dev=(HR@20:0.4118,NDCG@20:0.1991) [0.1 s] *
+INFO:root:Epoch 12    loss=1.3387 [52.4 s]	dev=(HR@20:0.4504,NDCG@20:0.2197) [0.1 s] *
+INFO:root:Epoch 13    loss=1.3016 [52.1 s]	dev=(HR@20:0.4832,NDCG@20:0.2380) [0.1 s] *
+INFO:root:Epoch 14    loss=1.2635 [52.7 s]	dev=(HR@20:0.5133,NDCG@20:0.2532) [0.1 s] *
+INFO:root:Epoch 15    loss=1.2288 [52.9 s]	dev=(HR@20:0.5351,NDCG@20:0.2638) [0.1 s] *
+INFO:root:Epoch 16    loss=1.1971 [52.5 s]	dev=(HR@20:0.5492,NDCG@20:0.2709) [0.1 s] *
+INFO:root:Epoch 17    loss=1.1695 [52.1 s]	dev=(HR@20:0.5562,NDCG@20:0.2752) [0.1 s] *
+INFO:root:Epoch 18    loss=1.1460 [51.9 s]	dev=(HR@20:0.5585,NDCG@20:0.2779) [0.1 s] *
+INFO:root:Epoch 19    loss=1.1250 [53.3 s]	dev=(HR@20:0.5648,NDCG@20:0.2798) [0.1 s] *
+INFO:root:Epoch 20    loss=1.1075 [51.8 s]	dev=(HR@20:0.5703,NDCG@20:0.2804) [0.1 s] *
+INFO:root:Epoch 21    loss=1.0925 [43.7 s]	dev=(HR@20:0.5718,NDCG@20:0.2814) [0.1 s] *
+INFO:root:Epoch 22    loss=1.0791 [43.0 s]	dev=(HR@20:0.5695,NDCG@20:0.2805) [0.1 s]
+INFO:root:Epoch 23    loss=1.0666 [43.0 s]	dev=(HR@20:0.5679,NDCG@20:0.2799) [0.1 s]
+INFO:root:Epoch 24    loss=1.0564 [44.1 s]	dev=(HR@20:0.5664,NDCG@20:0.2796) [0.1 s]
+INFO:root:Early stop manually
+INFO:root:
+--------------------------------------------- END: 2026-12-03 14:42:20 ---------------------------------------------

@@ -1,0 +1,335 @@
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 21:17:10 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eval_batch_size    | 256     
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ test_all           | 0       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Reading data from "data/", dataset = "iFashion" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 300000, "# item": 81614, "# entry": 1607813
+INFO:root:Save corpus to data/iFashion\BaseReader.pkl
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 23:11:49 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eval_batch_size    | 64      
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/iFashion\BaseReader.pkl
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-06 23:14:21 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eval_batch_size    | 64      
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/iFashion\BaseReader.pkl
+INFO:root:#params: 24423424
+INFO:root:LightGCN(
+  (encoder): LGCNEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 81615x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 300001x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@20:0.0001,NDCG@20:0.0000)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.4113 [62.6 s]    dev=(HR@20:0.0230,NDCG@20:0.0089) * [2.9 s]
+INFO:root:Epoch 2     loss=0.2805 [62.2 s]    (dev skipped)
+INFO:root:Epoch 3     loss=0.2569 [62.0 s]    (dev skipped)
+INFO:root:Epoch 4     loss=0.2390 [62.2 s]    (dev skipped)
+INFO:root:Epoch 5     loss=0.2232 [61.9 s]    dev=(HR@20:0.0304,NDCG@20:0.0123) * [2.8 s]
+INFO:root:Epoch 6     loss=0.2102 [61.8 s]    (dev skipped)
+INFO:root:Epoch 7     loss=0.2001 [62.0 s]    (dev skipped)
+INFO:root:Epoch 8     loss=0.1909 [62.3 s]    (dev skipped)
+INFO:root:Epoch 9     loss=0.1823 [62.3 s]    (dev skipped)
+INFO:root:Epoch 10    loss=0.1736 [62.9 s]    dev=(HR@20:0.0360,NDCG@20:0.0144) * [2.8 s]
+INFO:root:Epoch 11    loss=0.1648 [62.1 s]    (dev skipped)
+INFO:root:Epoch 12    loss=0.1550 [62.4 s]    (dev skipped)
+INFO:root:Epoch 13    loss=0.1459 [62.4 s]    (dev skipped)
+INFO:root:Epoch 14    loss=0.1358 [62.0 s]    (dev skipped)
+INFO:root:Epoch 15    loss=0.1268 [62.2 s]    dev=(HR@20:0.0435,NDCG@20:0.0177) * [3.1 s]
+INFO:root:Epoch 16    loss=0.1178 [62.4 s]    (dev skipped)
+INFO:root:Epoch 17    loss=0.1101 [62.2 s]    (dev skipped)
+INFO:root:Epoch 18    loss=0.1025 [62.1 s]    (dev skipped)
+INFO:root:Epoch 19    loss=0.0963 [62.3 s]    (dev skipped)
+INFO:root:Epoch 20    loss=0.0904 [62.4 s]    dev=(HR@20:0.0499,NDCG@20:0.0203) * [2.9 s]
+INFO:root:Epoch 21    loss=0.0847 [62.2 s]    (dev skipped)
+INFO:root:Epoch 22    loss=0.0786 [62.1 s]    (dev skipped)
+INFO:root:Epoch 23    loss=0.0741 [62.4 s]    (dev skipped)
+INFO:root:Epoch 24    loss=0.0697 [62.3 s]    (dev skipped)
+INFO:root:Epoch 25    loss=0.0654 [62.2 s]    dev=(HR@20:0.0539,NDCG@20:0.0224) * [2.8 s]
+INFO:root:Epoch 26    loss=0.0609 [62.1 s]    (dev skipped)
+INFO:root:Epoch 27    loss=0.0574 [62.5 s]    (dev skipped)
+INFO:root:Epoch 28    loss=0.0537 [62.4 s]    (dev skipped)
+INFO:root:Epoch 29    loss=0.0500 [62.2 s]    (dev skipped)
+INFO:root:Epoch 30    loss=0.0475 [62.0 s]    dev=(HR@20:0.0586,NDCG@20:0.0244) * [2.8 s]
+INFO:root:Epoch 31    loss=0.0444 [62.3 s]    (dev skipped)
+INFO:root:Epoch 32    loss=0.0417 [62.3 s]    (dev skipped)
+INFO:root:Epoch 33    loss=0.0395 [62.1 s]    (dev skipped)
+INFO:root:Epoch 34    loss=0.0372 [62.1 s]    (dev skipped)
+INFO:root:Epoch 35    loss=0.0350 [62.3 s]    dev=(HR@20:0.0612,NDCG@20:0.0259) * [3.1 s]
+INFO:root:Epoch 36    loss=0.0328 [62.3 s]    (dev skipped)
+INFO:root:Epoch 37    loss=0.0306 [62.1 s]    (dev skipped)
+INFO:root:Epoch 38    loss=0.0290 [62.3 s]    (dev skipped)
+INFO:root:Epoch 39    loss=0.0273 [62.3 s]    (dev skipped)
+INFO:root:Epoch 40    loss=0.0256 [62.2 s]    dev=(HR@20:0.0635,NDCG@20:0.0271) * [2.9 s]
+INFO:root:Epoch 41    loss=0.0245 [62.0 s]    (dev skipped)
+INFO:root:Epoch 42    loss=0.0229 [62.3 s]    (dev skipped)
+INFO:root:Epoch 43    loss=0.0220 [62.3 s]    (dev skipped)
+INFO:root:Epoch 44    loss=0.0206 [62.2 s]    (dev skipped)
+INFO:root:Epoch 45    loss=0.0193 [62.1 s]    dev=(HR@20:0.0654,NDCG@20:0.0280) * [2.7 s]
+INFO:root:Epoch 46    loss=0.0185 [62.3 s]    (dev skipped)
+INFO:root:Epoch 47    loss=0.0174 [62.3 s]    (dev skipped)
+INFO:root:Epoch 48    loss=0.0164 [62.3 s]    (dev skipped)
+INFO:root:Epoch 49    loss=0.0158 [62.0 s]    (dev skipped)
+INFO:root:Epoch 50    loss=0.0148 [62.3 s]    dev=(HR@20:0.0667,NDCG@20:0.0287) * [2.9 s]
+INFO:root:Epoch 51    loss=0.0140 [62.3 s]    (dev skipped)
+INFO:root:Epoch 52    loss=0.0135 [62.2 s]    (dev skipped)
+INFO:root:Epoch 53    loss=0.0129 [62.1 s]    (dev skipped)
+INFO:root:Epoch 54    loss=0.0120 [62.4 s]    (dev skipped)
+INFO:root:Epoch 55    loss=0.0116 [62.3 s]    dev=(HR@20:0.0672,NDCG@20:0.0291) * [2.9 s]
+INFO:root:Epoch 56    loss=0.0113 [62.2 s]    (dev skipped)
+INFO:root:Epoch 57    loss=0.0103 [62.1 s]    (dev skipped)
+INFO:root:Epoch 58    loss=0.0101 [62.4 s]    (dev skipped)
+INFO:root:Epoch 59    loss=0.0095 [62.2 s]    (dev skipped)
+INFO:root:Epoch 60    loss=0.0092 [62.1 s]    dev=(HR@20:0.0675,NDCG@20:0.0294) * [2.8 s]
+INFO:root:Epoch 61    loss=0.0089 [62.4 s]    (dev skipped)
+INFO:root:Epoch 62    loss=0.0082 [62.3 s]    (dev skipped)
+INFO:root:Epoch 63    loss=0.0080 [63.0 s]    (dev skipped)
+INFO:root:Epoch 64    loss=0.0077 [62.2 s]    (dev skipped)
+INFO:root:Epoch 65    loss=0.0073 [62.3 s]    dev=(HR@20:0.0674,NDCG@20:0.0294) * [2.9 s]
+INFO:root:Epoch 66    loss=0.0071 [62.3 s]    (dev skipped)
+INFO:root:Epoch 67    loss=0.0069 [62.2 s]    (dev skipped)
+INFO:root:Epoch 68    loss=0.0065 [62.1 s]    (dev skipped)
+INFO:root:Epoch 69    loss=0.0061 [62.3 s]    (dev skipped)
+INFO:root:Epoch 70    loss=0.0061 [62.4 s]    dev=(HR@20:0.0670,NDCG@20:0.0294) [2.7 s]
+INFO:root:Epoch 71    loss=0.0059 [62.4 s]    (dev skipped)
+INFO:root:Epoch 72    loss=0.0056 [62.0 s]    (dev skipped)
+INFO:root:Epoch 73    loss=0.0055 [62.3 s]    (dev skipped)
+INFO:root:Epoch 74    loss=0.0051 [62.3 s]    (dev skipped)
+INFO:root:Epoch 75    loss=0.0050 [62.2 s]    dev=(HR@20:0.0668,NDCG@20:0.0293) [2.6 s]
+INFO:root:Epoch 76    loss=0.0049 [62.2 s]    (dev skipped)
+INFO:root:Epoch 77    loss=0.0046 [62.4 s]    (dev skipped)
+INFO:root:Epoch 78    loss=0.0045 [62.2 s]    (dev skipped)
+INFO:root:Epoch 79    loss=0.0046 [62.0 s]    (dev skipped)
+INFO:root:Epoch 80    loss=0.0042 [62.2 s]    dev=(HR@20:0.0666,NDCG@20:0.0291) [3.0 s]
+INFO:root:Epoch 81    loss=0.0041 [62.4 s]    (dev skipped)
+INFO:root:Epoch 82    loss=0.0040 [62.3 s]    (dev skipped)
+INFO:root:Epoch 83    loss=0.0039 [62.0 s]    (dev skipped)
+INFO:root:Epoch 84    loss=0.0037 [62.4 s]    (dev skipped)
+INFO:root:Epoch 85    loss=0.0037 [62.4 s]    dev=(HR@20:0.0663,NDCG@20:0.0293) [2.7 s]
+INFO:root:Early stop at 85 based on dev result.
+INFO:root:
+Best Iter(dev)=   65	 dev=(HR@20:0.0674,NDCG@20:0.0294) [5342.5 s]
+INFO:root:Load model from ../model/LightGCN/LightGCN__iFashion__0__lr=0.001__l2=0.0001__emb_size=64__n_layers=3__batch_size=2048.pt
+INFO:root:
+Dev  After Training: (HR@20:0.0674,NDCG@20:0.0294)
+INFO:root:
+Test After Training: (HR@20:0.0772,NDCG@20:0.0338)
+INFO:root:
+--------------------------------------------- END: 2026-12-07 00:43:41 ---------------------------------------------
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-07 09:56:22 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eval_batch_size    | 64      
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/iFashion\BaseReader.pkl
+INFO:root:#params: 24423424
+INFO:root:LightGCN(
+  (encoder): LGCNEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 81615x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 300001x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@20:0.0001,NDCG@20:0.0000)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.4113 [62.4 s]    dev=(HR@20:0.0230,NDCG@20:0.0089) * [2.7 s]
+INFO:root:Epoch 2     loss=0.2805 [62.1 s]    (dev skipped)
+INFO:root:Epoch 3     loss=0.2569 [62.3 s]    (dev skipped)
+INFO:root:Epoch 4     loss=0.2390 [62.2 s]    (dev skipped)
+INFO:root:Epoch 5     loss=0.2232 [62.2 s]    dev=(HR@20:0.0304,NDCG@20:0.0123) * [2.8 s]
+INFO:root:Epoch 6     loss=0.2102 [62.1 s]    (dev skipped)
+INFO:root:Epoch 7     loss=0.2001 [62.4 s]    (dev skipped)
+INFO:root:Epoch 8     loss=0.1909 [62.3 s]    (dev skipped)
+INFO:root:Epoch 9     loss=0.1823 [61.9 s]    (dev skipped)
+INFO:root:Epoch 10    loss=0.1736 [62.2 s]    dev=(HR@20:0.0360,NDCG@20:0.0144) * [3.3 s]
+INFO:root:Epoch 11    loss=0.1648 [62.2 s]    (dev skipped)
+INFO:root:Epoch 12    loss=0.1550 [62.2 s]    (dev skipped)
+INFO:root:Epoch 13    loss=0.1459 [62.1 s]    (dev skipped)
+INFO:root:Epoch 14    loss=0.1358 [62.3 s]    (dev skipped)
+INFO:root:Epoch 15    loss=0.1268 [62.2 s]    dev=(HR@20:0.0435,NDCG@20:0.0177) * [2.8 s]
+INFO:root:Epoch 16    loss=0.1178 [62.0 s]    (dev skipped)
+INFO:root:Epoch 17    loss=0.1101 [62.1 s]    (dev skipped)
+INFO:root:Epoch 18    loss=0.1025 [62.3 s]    (dev skipped)
+INFO:root:Epoch 19    loss=0.0963 [62.2 s]    (dev skipped)
+INFO:root:Epoch 20    loss=0.0904 [62.1 s]    dev=(HR@20:0.0499,NDCG@20:0.0203) * [2.7 s]
+INFO:root:Epoch 21    loss=0.0847 [62.0 s]    (dev skipped)
+INFO:root:Epoch 22    loss=0.0786 [62.2 s]    (dev skipped)
+INFO:root:Epoch 23    loss=0.0741 [62.1 s]    (dev skipped)
+INFO:root:Epoch 24    loss=0.0697 [62.2 s]    (dev skipped)
+INFO:root:Epoch 25    loss=0.0654 [62.0 s]    dev=(HR@20:0.0539,NDCG@20:0.0224) * [3.0 s]
+INFO:root:Epoch 26    loss=0.0609 [62.3 s]    (dev skipped)
+INFO:root:Epoch 27    loss=0.0574 [62.2 s]    (dev skipped)
+INFO:root:Epoch 28    loss=0.0537 [62.2 s]    (dev skipped)
+INFO:root:Epoch 29    loss=0.0500 [62.1 s]    (dev skipped)
+INFO:root:Epoch 30    loss=0.0475 [62.3 s]    dev=(HR@20:0.0586,NDCG@20:0.0244) * [3.2 s]
+INFO:root:Epoch 31    loss=0.0444 [62.2 s]    (dev skipped)
+INFO:root:Epoch 32    loss=0.0417 [62.1 s]    (dev skipped)
+INFO:root:Epoch 33    loss=0.0395 [62.2 s]    (dev skipped)
+INFO:root:Epoch 34    loss=0.0372 [62.2 s]    (dev skipped)
+INFO:root:Epoch 35    loss=0.0350 [62.2 s]    dev=(HR@20:0.0612,NDCG@20:0.0259) * [3.1 s]
+INFO:root:Epoch 36    loss=0.0328 [62.0 s]    (dev skipped)
+INFO:root:Epoch 37    loss=0.0306 [62.2 s]    (dev skipped)
+INFO:root:Epoch 38    loss=0.0290 [62.2 s]    (dev skipped)
+INFO:root:Epoch 39    loss=0.0273 [62.3 s]    (dev skipped)
+INFO:root:Epoch 40    loss=0.0256 [62.0 s]    dev=(HR@20:0.0635,NDCG@20:0.0271) * [2.8 s]
+INFO:root:Epoch 41    loss=0.0245 [62.3 s]    (dev skipped)
+INFO:root:Epoch 42    loss=0.0229 [62.2 s]    (dev skipped)
+INFO:root:Epoch 43    loss=0.0220 [62.1 s]    (dev skipped)
+INFO:root:Epoch 44    loss=0.0206 [62.0 s]    (dev skipped)
+INFO:root:Epoch 45    loss=0.0193 [62.3 s]    dev=(HR@20:0.0654,NDCG@20:0.0280) * [2.8 s]
+INFO:root:Epoch 46    loss=0.0185 [62.3 s]    (dev skipped)
+INFO:root:Epoch 47    loss=0.0174 [62.1 s]    (dev skipped)
+INFO:root:Epoch 48    loss=0.0164 [62.1 s]    (dev skipped)
+INFO:root:Epoch 49    loss=0.0158 [62.3 s]    (dev skipped)
+INFO:root:Epoch 50    loss=0.0148 [62.1 s]    dev=(HR@20:0.0667,NDCG@20:0.0287) * [3.2 s]
+INFO:root:Epoch 51    loss=0.0140 [62.1 s]    (dev skipped)
+INFO:root:Epoch 52    loss=0.0135 [62.2 s]    (dev skipped)
+INFO:root:Epoch 53    loss=0.0129 [62.2 s]    (dev skipped)
+INFO:root:Epoch 54    loss=0.0120 [62.1 s]    (dev skipped)
+INFO:root:Epoch 55    loss=0.0116 [62.1 s]    dev=(HR@20:0.0672,NDCG@20:0.0291) * [2.7 s]
+INFO:root:Epoch 56    loss=0.0113 [62.2 s]    (dev skipped)
+INFO:root:Epoch 57    loss=0.0103 [62.3 s]    (dev skipped)
+INFO:root:Epoch 58    loss=0.0101 [62.1 s]    (dev skipped)
+INFO:root:Epoch 59    loss=0.0095 [62.0 s]    (dev skipped)
+INFO:root:Epoch 60    loss=0.0092 [62.3 s]    dev=(HR@20:0.0675,NDCG@20:0.0294) * [2.8 s]
+INFO:root:Epoch 61    loss=0.0089 [62.2 s]    (dev skipped)
+INFO:root:Epoch 62    loss=0.0082 [62.2 s]    (dev skipped)
+INFO:root:Epoch 63    loss=0.0080 [62.1 s]    (dev skipped)
+INFO:root:Epoch 64    loss=0.0077 [62.3 s]    (dev skipped)
+INFO:root:Epoch 65    loss=0.0073 [62.1 s]    dev=(HR@20:0.0674,NDCG@20:0.0294) * [2.7 s]
+INFO:root:Epoch 66    loss=0.0071 [62.0 s]    (dev skipped)
+INFO:root:Epoch 67    loss=0.0069 [62.1 s]    (dev skipped)
+INFO:root:Epoch 68    loss=0.0065 [62.3 s]    (dev skipped)
+INFO:root:Epoch 69    loss=0.0061 [62.1 s]    (dev skipped)
+INFO:root:Epoch 70    loss=0.0061 [62.1 s]    dev=(HR@20:0.0670,NDCG@20:0.0294) [2.7 s]
+INFO:root:Epoch 71    loss=0.0059 [62.0 s]    (dev skipped)
+INFO:root:Epoch 72    loss=0.0056 [62.2 s]    (dev skipped)
+INFO:root:Epoch 73    loss=0.0055 [62.2 s]    (dev skipped)
+INFO:root:Epoch 74    loss=0.0051 [62.1 s]    (dev skipped)
+INFO:root:Epoch 75    loss=0.0050 [62.2 s]    dev=(HR@20:0.0668,NDCG@20:0.0293) [3.1 s]
+INFO:root:Epoch 76    loss=0.0049 [62.3 s]    (dev skipped)
+INFO:root:Epoch 77    loss=0.0046 [62.2 s]    (dev skipped)
+INFO:root:Epoch 78    loss=0.0045 [62.0 s]    (dev skipped)
+INFO:root:Epoch 79    loss=0.0046 [62.2 s]    (dev skipped)
+INFO:root:Epoch 80    loss=0.0042 [62.2 s]    dev=(HR@20:0.0666,NDCG@20:0.0291) [2.6 s]
+INFO:root:Epoch 81    loss=0.0041 [62.1 s]    (dev skipped)
+INFO:root:Epoch 82    loss=0.0040 [62.0 s]    (dev skipped)
+INFO:root:Epoch 83    loss=0.0039 [62.3 s]    (dev skipped)
+INFO:root:Epoch 84    loss=0.0037 [62.3 s]    (dev skipped)
+INFO:root:Epoch 85    loss=0.0037 [62.2 s]    dev=(HR@20:0.0663,NDCG@20:0.0293) [2.6 s]
+INFO:root:Early stop at 85 based on dev result.
+INFO:root:
+Best Iter(dev)=   65	 dev=(HR@20:0.0674,NDCG@20:0.0294) [5336.5 s]
+INFO:root:Load model from ../model/LightGCN/LightGCN__iFashion__0__lr=0.001__l2=0.0001__emb_size=64__n_layers=3__batch_size=2048.pt
+INFO:root:
+Dev  After Training: (HR@20:0.0674,NDCG@20:0.0294)
+INFO:root:
+Test After Training: (HR@20:0.0772,NDCG@20:0.0338)
+INFO:root:
+--------------------------------------------- END: 2026-12-07 11:25:35 ---------------------------------------------

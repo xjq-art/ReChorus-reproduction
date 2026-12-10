@@ -1,0 +1,20 @@
+# 模型权重（单个 .pt 达 135MB，超过 GitHub 单文件 100MB 上限）
+model/
+*.pt
+
+# Reader 缓存，可重新生成（单个 100MB+，超过上限）
+*.pkl
+
+# 数据集压缩包（可从来源重新下载）
+*.zip
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

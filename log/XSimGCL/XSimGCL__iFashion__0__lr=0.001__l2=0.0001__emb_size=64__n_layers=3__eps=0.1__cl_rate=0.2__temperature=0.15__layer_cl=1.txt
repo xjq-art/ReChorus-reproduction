@@ -1,0 +1,80 @@
+INFO:root:Namespace(model_name='XSimGCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-07 15:07:04 ---------------------------------------------
+INFO:root:
+===============================
+ Arguments          | Values   
+===============================
+ batch_size         | 2048    
+ cl_rate            | 0.2     
+ data_appendix      |         
+ dataset            | iFashion
+ dropout            | 0       
+ early_stop         | 20      
+ emb_size           | 64      
+ epoch              | 200     
+ eps                | 0.1     
+ eval_batch_size    | 64      
+ eval_interval      | 5       
+ gpu                | 0       
+ l2                 | 0.0001  
+ layer_cl           | 1       
+ lr                 | 0.001   
+ main_metric        | NDCG@20 
+ n_layers           | 3       
+ num_neg            | 1       
+ num_workers        | 0       
+ optimizer          | Adam    
+ random_seed        | 0       
+ save_final_results | 0       
+ temperature        | 0.15    
+ test_all           | 1       
+ topk               | 20      
+===============================
+INFO:root:Device: cuda
+INFO:root:Load corpus from data/iFashion\BaseReader.pkl
+INFO:root:#params: 24423424
+INFO:root:XSimGCL(
+  (encoder): XSimGCLEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.cuda.FloatTensor of size 81615x64 (cuda:0)]
+        (user_emb): Parameter containing: [torch.cuda.FloatTensor of size 300001x64 (cuda:0)]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@20:0.0000,NDCG@20:0.0000)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=1.3790 [81.3 s]    dev=(HR@20:0.0534,NDCG@20:0.0239) * [5.3 s]
+INFO:root:Epoch 2     loss=1.2884 [97.8 s]    (dev skipped)
+INFO:root:Epoch 3     loss=1.2289 [98.7 s]    (dev skipped)
+INFO:root:Epoch 4     loss=1.1386 [99.0 s]    (dev skipped)
+INFO:root:Epoch 5     loss=1.0270 [87.9 s]    dev=(HR@20:0.0719,NDCG@20:0.0326) * [3.1 s]
+INFO:root:Epoch 6     loss=0.9209 [78.3 s]    (dev skipped)
+INFO:root:Epoch 7     loss=0.8359 [77.9 s]    (dev skipped)
+INFO:root:Epoch 8     loss=0.7734 [78.1 s]    (dev skipped)
+INFO:root:Epoch 9     loss=0.7289 [80.1 s]    (dev skipped)
+INFO:root:Epoch 10    loss=0.6977 [82.4 s]    dev=(HR@20:0.0710,NDCG@20:0.0326) [3.2 s]
+INFO:root:Epoch 11    loss=0.6755 [81.6 s]    (dev skipped)
+INFO:root:Epoch 12    loss=0.6594 [81.3 s]    (dev skipped)
+INFO:root:Epoch 13    loss=0.6478 [81.6 s]    (dev skipped)
+INFO:root:Epoch 14    loss=0.6393 [81.6 s]    (dev skipped)
+INFO:root:Epoch 15    loss=0.6325 [80.7 s]    dev=(HR@20:0.0612,NDCG@20:0.0282) [3.3 s]
+INFO:root:Epoch 16    loss=0.6275 [80.6 s]    (dev skipped)
+INFO:root:Epoch 17    loss=0.6236 [81.0 s]    (dev skipped)
+INFO:root:Epoch 18    loss=0.6206 [88.2 s]    (dev skipped)
+INFO:root:Epoch 19    loss=0.6182 [96.1 s]    (dev skipped)
+INFO:root:Epoch 20    loss=0.6160 [95.0 s]    dev=(HR@20:0.0547,NDCG@20:0.0252) [5.6 s]
+INFO:root:Epoch 21    loss=0.6144 [95.8 s]    (dev skipped)
+INFO:root:Epoch 22    loss=0.6130 [95.4 s]    (dev skipped)
+INFO:root:Epoch 23    loss=0.6118 [95.8 s]    (dev skipped)
+INFO:root:Epoch 24    loss=0.6109 [94.8 s]    (dev skipped)
+INFO:root:Epoch 25    loss=0.6100 [95.4 s]    dev=(HR@20:0.0504,NDCG@20:0.0231) [5.2 s]
+INFO:root:Early stop at 25 based on dev result.
+INFO:root:
+Best Iter(dev)=    5	 dev=(HR@20:0.0719,NDCG@20:0.0326) [2212.2 s]
+INFO:root:Load model from ../model/XSimGCL/XSimGCL__iFashion__0__lr=0.001__l2=0.0001__emb_size=64__n_layers=3__eps=0.1__cl_rate=0.2__temperature=0.15__layer_cl=1.pt
+INFO:root:
+Dev  After Training: (HR@20:0.0719,NDCG@20:0.0326)
+INFO:root:
+Test After Training: (HR@20:0.0824,NDCG@20:0.0378)
+INFO:root:
+--------------------------------------------- END: 2026-12-07 15:44:24 ---------------------------------------------
