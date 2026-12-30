@@ -1,3 +1,6 @@
+> **第 27 组复现说明**：本仓库包含 LightGCN、SimGCL 与 XSimGCL 在 Yelp2018、iFashion 上的复现代码、预处理数据与训练日志。
+> 复现步骤、数据划分口径与文件清单见 [提交说明.md](./提交说明.md)；模型权重（`model/`）因体积原因未上传，可按说明中的命令重新训练。
+
 ## [logo](./ReChorus-master/docs/_static/logo2.0.png)
 
 ![PyPI - Python Version](https://img.shields.io/badge/pyhton-3.10-blue)

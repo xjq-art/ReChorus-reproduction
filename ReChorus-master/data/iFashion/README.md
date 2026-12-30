@@ -3,7 +3,7 @@
 ## 数据来源
 - 官方预处理数据（SGL / SELFRec 仓库，XSimGCL 论文使用）：
   https://github.com/wujcan/SGL-TensorFlow/tree/main/dataset
-- 本目录 `raw/` 下保留原始下载文件：`ifashion.train`、`ifashion.test`
+- 原始下载文件位于 `_SELFRec_data_source/iFashion/raw/`：`ifashion.train`、`ifashion.test`
 
 ## 格式说明
 - `train.csv` / `dev.csv` / `test.csv`：制表符分隔，列 `user_id`, `item_id`, `time`
@@ -12,11 +12,13 @@
 
 ## 划分
 - 官方原始划分：train 80% / test 20%
-- 本目录（调参用）：在每个用户内部从官方 train 中随机抽 12.5% 作为 dev，
-  整体约为 train 70% / dev 10% / test 20%，随机种子 2024
-- 同级目录 `iFashion_full/`：train = 官方 train（即本目录 train+dev），dev 同本目录，test 同本目录。
-  用于按论文做法「调好参后合并 train+dev 训练，再在 test 上报告最终结果」；
-  使用该目录时必须关闭早停、固定 epoch 数，避免 dev 与 train 重叠造成泄漏。
+- 本目录（调参用）：用固定随机种子 2024（`numpy.random.default_rng`）从官方 train 中全局抽取 12.5% 作为 dev：
+  对全部训练交互做一次随机排列，按排列顺序取前 `round(0.125×N)` 条，跳过仅有 1 条交互的用户
+  （这些交互留在 train）；其余为 train。每个用户的 dev 条数由随机抽样决定（均值约 12.5%，可为 0），
+  整体约为 train 70% / dev 10% / test 20%。
+- 生成脚本：`data/prepare_yelp_ifashion.py`；已验证其输出与本目录 CSV 逐字节一致。
+- 本仓库未提供 `iFashion_full/` 目录；如需按论文“合并 train+dev 重新训练”的设置，可自行合并本目录
+  train.csv 与 dev.csv（此时应关闭早停或固定训练轮数）。本报告实验均以 dev 早停，未使用该设置。
 
 ## 统计
 - #users (0-based raw max): 300,000
